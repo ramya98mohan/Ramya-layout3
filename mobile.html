@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .section {
+        margin-bottom: 40px;
+    }
+
+    .section h1 {
+        text-align: center;
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .grid-item {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        border-radius: 8px;
+        background-color: white;
+    }
+
+    .grid-item img {
+        max-width: 100%;
+        max-height: 50px;
+        object-fit: contain;
+    }
+
+    @media (min-width: 768px) {
+        .grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (min-width: 992px) {
+        .grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+</style>
+
+<body>
+    <div class="container">
+
+        <div class="section mobile">
+            <h1>All Brands Are Available</h1>
+            <h2>Mobiles Brands</h2>
+            <div class="grid">
+                <div class="grid-item"><img src="Rectangle 234.png" alt="vivo"></div>
+                <div class="grid-item"><img src="Rectangle 242.png" alt="mi"></div>
+                <div class="grid-item"><img src="Rectangle 236.png" alt="oppo"></div>
+                <div class="grid-item"><img src="Rectangle 213.png" alt="asus"></div>
+                <div class="grid-item"><img src="Rectangle 290.png" alt="iqoo"></div>
+                <div class="grid-item"><img src="Rectangle 215.png" alt="realme"></div>
+                <div class="grid-item"><img src="Rectangle 240.png" alt="iphone"></div>
+                <div class="grid-item"><img src="Rectangle 217.png" alt="infinix"></div>
+                <div class="grid-item"><img src="Rectangle 235.png" alt="oneplus"></div>
+                <div class="grid-item"><img src="Rectangle 243.png" alt="poco"></div>
+            </div>
+        </div>
+
+        <div class="section electro">
+            <h2>Electro Product Brands</h2>
+            <div class="grid">
+                <div class="grid-item"><img src="Rectangle 289.png" alt="LG"></div>
+                <div class="grid-item"><img src="Rectangle 214.png" alt="Voltas"></div>
+                <div class="grid-item"><img src="Rectangle 239.png" alt="Daikin"></div>
+                <div class="grid-item"><img src="Rectangle 216.png" alt="Carrier"></div>
+                <div class="grid-item"><img src="Rectangle 241.png" alt="Panasonic"></div>
+                <div class="grid-item"><img src="Rectangle 218.png" alt="Bosch"></div>
+                <div class="grid-item"><img src="Rectangle 219.png" alt="Haier"></div>
+                <div class="grid-item"><img src="Rectangle 220.png" alt="Hitachi"></div>
+                <div class="grid-item"><img src="Rectangle 221.png" alt="Daikin"></div>
+                <div class="grid-item"><img src="Rectangle 222.png" alt="Carrier"></div>
+                <div class="grid-item"><img src="Rectangle 223.png" alt="Panasonic"></div>
+                <div class="grid-item"><img src="Rectangle 224.png" alt="Bosch"></div>
+                <div class="grid-item"><img src="Rectangle 225.png" alt="Haier"></div>
+                <div class="grid-item"><img src="Rectangle 226.png" alt="Hitachi"></div>
+            </div>
+        </div>
+        <div class="section mobile">
+            <h2>Gadged Brands</h2>
+            <div class="grid">
+                <div class="grid-item"><img src="Rectangle 227.png" alt="vivo"></div>
+                <div class="grid-item"><img src="Rectangle 228.png" alt="mi"></div>
+                <div class="grid-item"><img src="Rectangle 229.png" alt="oppo"></div>
+                <div class="grid-item"><img src="Rectangle 230.png" alt="asus"></div>
+                <div class="grid-item"><img src="Rectangle 231.png" alt="iqoo"></div>
+                <div class="grid-item"><img src="Rectangle 232.png" alt="realme"></div>
+                <div class="grid-item"><img src="Rectangle 233.png" alt="iphone"></div>
+                <div class="grid-item"><img src="Rectangle 234.png" alt="infinix"></div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
